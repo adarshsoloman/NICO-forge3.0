@@ -1,0 +1,19 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Data files
+*.jsonl
+!examples/*.jsonl
+
+# Checkpoints
+checkpoints/
+*.json
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
